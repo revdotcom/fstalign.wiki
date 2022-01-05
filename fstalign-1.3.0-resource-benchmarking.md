@@ -21,6 +21,9 @@ WER 0.3 --> 0.9 :: Runtime 21s --> 41s
 
 WER 0.3 --> 0.9 :: Runtime 1.6s --> 20s
 
+### Note
+The analysis here used the `generate_wer_test_data.pl` script, which script provides an approximate WER, the algorithm could use some fine tuning to be exact.
+
 ## RAM Usage Comparison
 ![ram](https://github.com/revdotcom/fstalign/blob/feature/FSTALIGN-40/tools/images/120_vs_130_ram.png)
 
